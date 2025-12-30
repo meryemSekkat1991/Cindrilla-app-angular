@@ -13,7 +13,7 @@ import { faXmark } from '@fortawesome/free-solid-svg-icons';
       <nav class="mx-auto flex max-w-7xl items-center justify-between p-6 lg:px-8" aria-label="Global">
         <div class="flex lg:flex-1">
           <a routerLink="/" class="-m-1.5 p-1.5 flex items-center gap-2">
-            <img class="h-8 w-auto" src="https://tailwindcss.com/plus-assets/img/logos/mark.svg?color=indigo&shade=600" alt="Logo">
+            <img class="h-8 w-auto" src="https://i.ibb.co/LDjMmR8T/favricon.jpg" alt="Logo">
             <span class="text-lg font-semibold text-gray-900">Cinderella</span>
           </a>
         </div>
